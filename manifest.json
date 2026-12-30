@@ -1,0 +1,103 @@
+{
+  "version": "0.9.5",
+  "host": "demo.tokenlum.cn",
+  "mode": "AUDIO",
+  "defaultAvatar": "sha256:e565bd5f0ba324614749d2826c1b12eef5aa2d946fad8c73bfee4ea3d63620c6",
+  "files": [
+    {
+      "name": "LICENSE",
+      "bytes": 19346,
+      "sha256": "3711f963c05d0be80d53e5923308a6dee31b203da23435c9cfb7c7b6e4dd5e19"
+    },
+    {
+      "name": "README.md",
+      "bytes": 2024,
+      "sha256": "179d1fe8f44c7de051dc794fc9ab2f8b0c812f38d95558b7a94d3e649d7ce5f3"
+    },
+    {
+      "name": "catalog/avatars.json",
+      "bytes": 405,
+      "sha256": "8935867ac60c1a711e19cdbf9033dda2cd4ef406d9f218478885d3de96180f4d"
+    },
+    {
+      "name": "docs/api.en-US.md",
+      "bytes": 31993,
+      "sha256": "1a701ad6bf10b63381ddcd6f7025b81c3d621d2f30166825c5a55fcf0e984b0b"
+    },
+    {
+      "name": "docs/assets/nanoavatar.svg",
+      "bytes": 9710,
+      "sha256": "c44d1082795e7a1181a742d578f32c8ea36bfacfef349572b0ca870c9743e964"
+    },
+    {
+      "name": "docs/python-player.en-US.md",
+      "bytes": 3006,
+      "sha256": "ea1ed4edfc95c34aa38562ef9af780906514703d3b3e3f979863093ab6682270"
+    },
+    {
+      "name": "docs/python-sdk.en-US.md",
+      "bytes": 3834,
+      "sha256": "d6da0346996fc13cd212eee626989f4c7ab2816c24e1784f66b106118282689b"
+    },
+    {
+      "name": "sdk/python/_player_sdl.py",
+      "bytes": 10726,
+      "sha256": "6df6b4fab387d629f51421fcfc320976e44d3bc4242326b8b1bdea8ea383909e"
+    },
+    {
+      "name": "sdk/python/_sdk_tls.py",
+      "bytes": 433,
+      "sha256": "c90a4f297703f182701175000e271b4cd68600baff980270ac05def3870a6f02"
+    },
+    {
+      "name": "sdk/python/api_client.py",
+      "bytes": 4673,
+      "sha256": "7252ef62e5ad0c9522559e78688c6017068a03934a32133eae6d149732c37789"
+    },
+    {
+      "name": "sdk/python/avatar-pack/presenter_12328b_pingpong/AvatarPack.zip",
+      "bytes": 37054308,
+      "sha256": "a150b3fa3d695cf02cbc5a6ab1e2d85d6d30f32cb3858acebf9c682a3c272985"
+    },
+    {
+      "name": "sdk/python/avatar-pack/presenter_12328b_pingpong/README.md",
+      "bytes": 347,
+      "sha256": "4fe496e9565482e089633787311db6c75c01bb76d22842586e6ee1ab88769e7e"
+    },
+    {
+      "name": "sdk/python/avatar_portrait.py",
+      "bytes": 8716,
+      "sha256": "baf6287909f547bfd0d8eb05cd227e9775bc90ffa36e05dd685b2a34a1c2bb0b"
+    },
+    {
+      "name": "sdk/python/avatar_session.py",
+      "bytes": 19176,
+      "sha256": "31e5b9327cf27aa26c3a384d20d117e0234341f9ff7f1e107b6bd7f71d8c1bbb"
+    },
+    {
+      "name": "sdk/python/desktop-requirements.txt",
+      "bytes": 47,
+      "sha256": "235b0055f98e371d1fad01b9fbac3529361f1090e8ab17857a378c379063e358"
+    },
+    {
+      "name": "sdk/python/player-requirements.txt",
+      "bytes": 288,
+      "sha256": "bbd58182c3f666e64e3ae8592c428dc259099a083b50e6eec1fead5618d14e34"
+    },
+    {
+      "name": "sdk/python/player.py",
+      "bytes": 17137,
+      "sha256": "18d345fc3919a154b9b2605d73c74d4f1d3072ef890743c9a356b44b1630c231"
+    },
+    {
+      "name": "sdk/python/requirements.txt",
+      "bytes": 37,
+      "sha256": "8af23681b4de5a06711bef843a8fca2e6e683fd54999c4983267a11e4346cec7"
+    },
+    {
+      "name": "sdk/python/sdk_defaults.py",
+      "bytes": 283,
+      "sha256": "6f55897b47431915de9cf00dd3426469cb3960322bed53779317df8bd60d7942"
+    }
+  ]
+}

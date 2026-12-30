@@ -1,0 +1,16 @@
+.env
+.env.*
+*.key
+*.pem
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.wav
+*.pcm
+*.mp4
+*.log
+*.part
+*.zip
+!sdk/python/avatar-pack/*/AvatarPack.zip
+dist/

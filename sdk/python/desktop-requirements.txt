@@ -1,0 +1,2 @@
+-r player-requirements.txt
+PySDL2-dll==2.32.10

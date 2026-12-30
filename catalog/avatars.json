@@ -1,0 +1,15 @@
+{
+  "items": [
+    {
+      "name": "presenter_12328b_pingpong",
+      "avatarId": "sha256:e565bd5f0ba324614749d2826c1b12eef5aa2d946fad8c73bfee4ea3d63620c6",
+      "loopMode": "pingpong",
+      "zip": {
+        "bytes": 37054308,
+        "sha256": "a150b3fa3d695cf02cbc5a6ab1e2d85d6d30f32cb3858acebf9c682a3c272985"
+      }
+    }
+  ],
+  "source": "/v1/avatars",
+  "generatedAtUtc": "2026-12-28T11:55:45Z"
+}
